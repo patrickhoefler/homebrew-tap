@@ -5,22 +5,22 @@
 class Dockerfilegraph < Formula
   desc "Visualize your multi-stage Dockerfile"
   homepage "https://github.com/patrickhoefler/dockerfilegraph"
-  version "0.21.0"
+  version "0.21.1"
 
   depends_on "graphviz"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/patrickhoefler/dockerfilegraph/releases/download/v0.21.0/dockerfilegraph_0.21.0_darwin_amd64.tar.gz"
-      sha256 "5711e958fec174ed8e310e434f28e09e79befc5438dcfa9fcb2914af972c5970"
+      url "https://github.com/patrickhoefler/dockerfilegraph/releases/download/v0.21.1/dockerfilegraph_0.21.1_darwin_amd64.tar.gz"
+      sha256 "dcc6b6dd7b0f89cf8ce0d411ea88959f66a06a55b5eb22a04456e1445c7743fd"
 
       define_method(:install) do
         bin.install "dockerfilegraph"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/patrickhoefler/dockerfilegraph/releases/download/v0.21.0/dockerfilegraph_0.21.0_darwin_arm64.tar.gz"
-      sha256 "235685e1d8bbeb7403ec000758dedc0cea04d2a91e109eab3e291db3e98ef208"
+      url "https://github.com/patrickhoefler/dockerfilegraph/releases/download/v0.21.1/dockerfilegraph_0.21.1_darwin_arm64.tar.gz"
+      sha256 "cc203fcc6a4cf2b0f5e3add6a0ece03ec9ac9ee65d47bd96cff67e895105c3ba"
 
       define_method(:install) do
         bin.install "dockerfilegraph"
@@ -30,15 +30,15 @@ class Dockerfilegraph < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/patrickhoefler/dockerfilegraph/releases/download/v0.21.0/dockerfilegraph_0.21.0_linux_amd64.tar.gz"
-      sha256 "85f4d7866d0daea8aff22ee5b4f6dc1d65d36ffbcf887e01592ef8958c663022"
+      url "https://github.com/patrickhoefler/dockerfilegraph/releases/download/v0.21.1/dockerfilegraph_0.21.1_linux_amd64.tar.gz"
+      sha256 "bb118fe975cbd7c983189ecce6ae310644a7a9677579792f435a259613a25b0d"
       define_method(:install) do
         bin.install "dockerfilegraph"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/patrickhoefler/dockerfilegraph/releases/download/v0.21.0/dockerfilegraph_0.21.0_linux_arm64.tar.gz"
-      sha256 "4bbda23eb53f42500812c414c11618938bef1eadc1ecee00277144d4d1c505eb"
+      url "https://github.com/patrickhoefler/dockerfilegraph/releases/download/v0.21.1/dockerfilegraph_0.21.1_linux_arm64.tar.gz"
+      sha256 "bc6d6cb2ac82a71fbb471d30b29001b1b0edcdbe8814ad4cc584770a38920596"
       define_method(:install) do
         bin.install "dockerfilegraph"
       end
